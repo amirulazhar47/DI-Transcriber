@@ -1,0 +1,7 @@
+{
+  "name": "AI Domestic Inquiry Transcriber",
+  "description": "An AI-powered transcription tool for Domestic Inquiry sessions. It captures audio via microphone, transcribes conversations in English and Malay in real-time, and formats the output like a chat log to distinguish between conversational turns.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
